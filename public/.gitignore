@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# No need to ignore anything else - all your files are safe!

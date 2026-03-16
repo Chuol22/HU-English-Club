@@ -1,0 +1,39 @@
+[
+  {
+    "title": "Home",
+    "content": "Welcome to Haramaya University English Club. Empowering communication and confidence.",
+    "url": "index.html",
+    "keywords": ["hu", "english club", "haramaya", "home"]
+  },
+  {
+    "title": "About Us",
+    "content": "Learn about HU English Club mission, vision and objectives.",
+    "url": "about.html",
+    "keywords": ["mission", "vision", "history"]
+  },
+  {
+    "title": "Events",
+    "content": "Explore upcoming and past events, competitions and programs.",
+    "url": "events.html",
+    "keywords": ["programs", "meetings", "activities"]
+  },
+  {
+    "title": "Membership",
+    "content": "Join HU English Club and become an active member.",
+    "url": "membership.html",
+    "keywords": ["join", "register", "apply"]
+  },
+  {
+    "title": "Contact",
+    "content": "Contact HU English Club for inquiries and support.",
+    "url": "contact.html",
+    "keywords": ["email", "location", "support"]
+  },
+
+  {
+  "title": "Spelling Competition 2026",
+  "content": "Annual spelling competition organized by HU English Club.",
+  "url": "events.html#spelling2026",
+  "keywords": ["competition", "spelling", "english"]
+}
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Inter-University Debate",
+    "category": "debate",
+    "date": "2026-02-10",
+    "venue": "Main Hall",
+    "description": "A competitive debate among top universities.",
+    "register": "https://docs.google.com/forms/d/1-z-iANVVxlB08njbXR_8OsYDOdbNPEWrJLiJq86QJco/edit"
+  },
+  {
+    "id": 2,
+    "title": "Public Speaking Workshop",
+    "category": "workshop",
+    "date": "2026-02-15",
+    "venue": "Room 204",
+    "description": "Learn effective speaking and confidence building.",
+    "register": "https://docs.google.com/forms/d/1-z-iANVVxlB08njbXR_8OsYDOdbNPEWrJLiJq86QJco/edit"
+  },
+  {
+    "id": 3,
+    "title": "English Club Social Night",
+    "category": "social",
+    "date": "2026-02-20",
+    "venue": "Student Lounge",
+    "description": "Fun games and English conversation night.",
+    "register": "https://docs.google.com/forms/d/1-z-iANVVxlB08njbXR_8OsYDOdbNPEWrJLiJq86QJco/edit"
+  }
+]
