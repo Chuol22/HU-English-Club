@@ -612,3 +612,37 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 window.addEventListener('hashchange', setActiveLink);
+function containerCards() {
+    const cards = document.querySelectorAll('.abc'); // Changed to select .abc elements
+    
+    cards.forEach(card => {
+        const windowHeight = window.innerHeight;
+        const cardTop = card.getBoundingClientRect().top;
+        const triggerPoint = windowHeight - 100; // Trigger when card is 100px from bottom
+
+        if (cardTop < triggerPoint) {
+            card.classList.add('active');
+        } else {
+            // Optional: Remove class when scrolled past (uncomment if you want this behavior)
+            // card.classList.remove('active');
+        }
+    });
+}
+
+// Run on scroll
+window.addEventListener('scroll', containerCards);
+
+// Run immediately to show cards that are already visible on page load
+containerCards();
+
+// Throttle the scroll event for better performance
+let isScrolling = false;
+window.addEventListener('scroll', () => {
+    if (!isScrolling) {
+        window.requestAnimationFrame(() => {
+            containerCards();
+            isScrolling = false;
+        });
+        isScrolling = true;
+    }
+});
