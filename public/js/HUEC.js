@@ -2,70 +2,70 @@
 let eventsData = [];
 
 // ================= CUSTOM CURSOR =================
-const cursor = document.querySelector('.cursor');
-if (cursor) {
-    document.addEventListener('mousemove', (e) => {
-        cursor.style.left = e.clientX + 'px';
-        cursor.style.top = e.clientY + 'px';
-    });
+        const cursor = document.querySelector('.cursor');
+        if (cursor) {
+            document.addEventListener('mousemove', (e) => {
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
+            });
 
-    const hoverElements = document.querySelectorAll('a, button, .search-trigger, .menu-toggle, .close-overlay, .suggestion-item');
-    hoverElements.forEach(el => {
-        el.addEventListener('mouseenter', () => {
-            cursor.style.transform = 'translate(-50%, -50%) scale(2)';
-        });
-        el.addEventListener('mouseleave', () => {
-            cursor.style.transform = 'translate(-50%, -50%) scale(1)';
-        });
-    });
-}
-
-// ================= NAVBAR SCROLL EFFECT =================
-const navbar = document.querySelector('.navbar');
-const sections = document.querySelectorAll('section');
-const navLinks = document.querySelectorAll('.nav-link');
-
-window.addEventListener('scroll', () => {
-    if (navbar) {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
+            const hoverElements = document.querySelectorAll('a, button, .search-trigger, .menu-toggle, .close-overlay, .suggestion-item');
+            hoverElements.forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursor.style.transform = 'translate(-50%, -50%) scale(2)';
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursor.style.transform = 'translate(-50%, -50%) scale(1)';
+                });
+            });
         }
-    }
 
-    let current = '';
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 150;
-        const sectionHeight = section.clientHeight;
-        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
-            current = section.getAttribute('id');
-        }
-    });
+        // ================= NAVBAR SCROLL EFFECT =================
+        const navbar = document.querySelector('.navbar');
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
 
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === '#' + current) {
-            link.classList.add('active');
-        }
-    });
-});
+        window.addEventListener('scroll', () => {
+            if (navbar) {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            }
 
-// ================= MOBILE MENU TOGGLE =================
-const menuToggle = document.getElementById('menuToggle');
-const navLinksContainer = document.querySelector('.nav-links');
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
 
-if (menuToggle && navLinksContainer) {
-    menuToggle.addEventListener('click', () => {
-        navLinksContainer.classList.toggle('show');
-    });
-
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            navLinksContainer.classList.remove('show');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
         });
-    });
-}
+
+        // ================= MOBILE MENU TOGGLE =================
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinksContainer = document.querySelector('.nav-links');
+
+        if (menuToggle && navLinksContainer) {
+                menuToggle.addEventListener('click', () => {
+                    navLinksContainer.classList.toggle('show');
+                });
+
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        navLinksContainer.classList.remove('show');
+                    });
+                });
+            }
 
 // ================= SCROLL PROGRESS BAR =================
 const progressBar = document.querySelector('.progress-bar');
