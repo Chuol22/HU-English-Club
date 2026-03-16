@@ -40,7 +40,7 @@ a {
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1000px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -117,7 +117,7 @@ a {
 }
 
 .club-name {
-    font-weight: 700;
+    font-weight: 600;
     font-size: 1.4rem;
     color: white;
 }
@@ -138,7 +138,7 @@ a {
 
 .nav-link {
     color: white;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 1rem;
     padding-bottom: 5px;
     border-bottom: 2px solid transparent;
@@ -304,7 +304,7 @@ a {
     border: 1px solid var(--secondary);
     border-radius: 40px;
     margin-top: 1.2rem;
-    max-width: 750px;
+    max-width: 500px;
     width: 100%;
     color: var(--text);
     overflow: hidden;
